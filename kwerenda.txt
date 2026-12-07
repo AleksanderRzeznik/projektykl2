@@ -1,0 +1,3 @@
+SELECT id, imie, nazwisko FROM personel WHERE status = "Policjant";
+SELECT typ, COUNT(marka) FROM pojazdy GROUP BY typ;
+SELECT id, nazwisko FROM personel WHERE id NOT IN (SELECT id_personel FROM rejestr); / SELECT p.id, p.nazwisko FROM personel p LEFT JOIN rejestr r ON p.id = r.id_personel WHERE r.id_personel IS NULL;
